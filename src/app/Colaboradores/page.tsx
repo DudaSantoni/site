@@ -3,12 +3,11 @@ import { perfis } from '../model/data/perfis';
 export default function Colaboradores() {
     return (
         <main>
-            <section className="bg-[#80a630] px-4 md:px-10 xl:px-20 pt-28 md:pt-20 xl:pt-[20dvh] text-white pb-6">
-                <h1 className="text-4xl md:text-6xl xl:text-8xl font-bold mb-5">SOBRE NÓS</h1>
+            <section className="bg-[#80a630] px-4 md:px-10 xl:px-20 pt-28 md:pt-20 xl:pt-[20dvh] text-white pb-6 text-justify">
+                <h1 className="text-4xl md:text-6xl xl:text-8xl font-bold mb-5 mt-20">SOBRE NÓS</h1>
                 <p className="text-sm md:text-base xl:text-padrao">
-                    Somos uma plataforma criada com um propósito claro: facilitar a vida de quem trabalha no campo. Acreditamos que a tecnologia pode — e deve — ser uma aliada do produtor rural, oferecendo soluções simples, eficazes e acessíveis para o dia a dia no campo. <br />
-                    Nosso sistema foi desenvolvido por profissionais apaixonados por agronomia, inovação e produtividade rural. Entendemos os desafios da gestão agrícola e, por isso, criamos uma ferramenta focada em organização, controle e tomada de decisão baseada em dados.
-                </p>
+                    Somos uma plataforma de gestão agrícola criada para simplificar e revolucionar o trabalho no campo. Acreditamos que a tecnologia deve ser uma aliada acessível, oferecendo soluções intuitivas e eficazes para o produtor rural.
+                    Nosso sistema foi desenvolvido por profissionais com conhecimento em agronomia e inovação, que entendem os desafios da gestão rural. Criamos uma ferramenta robusta, focada em organização, controle total das operações e tomada de decisão baseada em dados concretos, permitindo que o agricultor maximize a produtividade e garanta um futuro mais lucrativo e sustentável.  </p>
             </section>
 
             <div className="w-full h-6 bg-[#8cad46]"></div>

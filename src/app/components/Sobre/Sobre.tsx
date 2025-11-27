@@ -7,9 +7,9 @@ export function Sobre() {
 
             <main className="flex flex-col items-center justify-center md:flex-row md:justify-around gap-10">
 
-                <section className="w-full md:w-3/5 pt-4 md:pt-0">
+                <section className="w-full md:w-3/5 pt-4 md:pt-0 text-justify">
 
-                    <h1 className="text-4xl md:text-8xl font-bold mb-6 md:mb-10">SOBRE</h1>
+                    <h1 className="text-4xl md:text-8xl font-bold mb-6 md:mb-10 mt-20">SOBRE</h1>
 
                     <p className="text-sm md:text-2xl w-full mb-4">
                         O projeto NextGen - Soluções Agrícolas contribuirá diretamente para a sociedade ao modernizar o setor agrícola, promovendo uma agricultura mais **eficiente, sustentável e inteligente**. Através da coleta e análise de dados em tempo real (como umidade do solo, temperatura e localização geográfica), o sistema permite que produtores rurais tomem decisões mais precisas e estratégicas no cultivo da soja e, futuramente, de outras culturas.

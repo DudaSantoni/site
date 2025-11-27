@@ -1,28 +1,49 @@
+'use client';
 
+import React from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
-import Image from "next/image";
+import { CornerUpLeft } from 'lucide-react';
 
-export default function NotFound() {
+
+export default function App() {
     return (
-        <main className='bg-gradient-to-t from-[#37421F] to-[#87AE35] w-full h-[calc(100vh-var(--footer-height)-48px)] flex items-center justify-center gap-10 pt-[100px]'>
-            <Image
-                src="/logo1.png"
-                alt="logo da nextgen"
-                height={0}
-                width={0}
-                className='w-[25dvw] h-[25dvw]'
-                sizes='25dvw'
-            />
+        <main className="min-h-screen w-full bg-white flex items-center justify-center p-6 font-sans">
 
-            <section className='text-white flex flex-col justify-center items-center'>
-                <h1 className='text-6xl font-bold'>404 Não Encontrado</h1>
+            <section className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16 max-w-4xl w-full transition-all duration-300">
 
-                <Link href="/" className="flex items-center justify-center gap-[10px] bg-white text-[#37421F] font-bold py-4 rounded-[18px] mt-6 hover:bg-[#1b210f] transition-colors text-[24px] w-[400px]">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" fill="currentColor" viewBox="0 0 16 16">
-                        <path fillRule="evenodd" d="M14.5 1.5a.5.5 0 0 1 .5.5v4.8a2.5 2.5 0 0 1-2.5 2.5H2.707l3.347 3.346a.5.5 0 0 1-.708.708l-4.2-4.2a.5.5 0 0 1 0-.708l4-4a.5.5 0 1 1 .708.708L2.707 8.3H12.5A1.5 1.5 0 0 0 14 6.8V2a.5.5 0 0 1 .5-.5" />
-                    </svg>
-                    Retornar ao Inicio
-                </Link>
+                <figure className="w-[65dvw] md:w-[22dvw] h-auto relative flex justify-center transition-all duration-100">
+                    <Image
+                        src="/logo2.png"
+                        alt="Logo NextGen Agricultural Technology"
+                        width={0}
+                        height={0}
+                        sizes="(max-width: 768px) 128px, 192px"
+                        style={{ width: '100%', height: 'auto' }}
+                        className="object-contain"
+                        priority
+                    />
+                </figure>
+
+                <section className="flex flex-col justify-center items-center md:items-start text-center md:text-left space-y-6">
+
+                    <h1 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">
+                        404 Não Encontrado
+                    </h1>
+
+                    <Link href='/'
+                        className="flex justify-center items-center gap-2 px-8 py-3 rounded-full text-white w-[70dvw] md:w-[18dvw] font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200 group"
+                        style={{
+                            background: 'linear-gradient(90deg, #7d9d42 0%, #9cc53b 100%)'
+                        }}
+                        aria-label="Voltar para a página inicial"
+                    >
+                        <CornerUpLeft className="w-5 h-5 group-hover:-translate-x-1 transition-transform" strokeWidth={2.5} />
+                        <span>Retornar ao Inicio</span>
+                    </Link>
+
+                </section>
+
             </section>
         </main>
     );

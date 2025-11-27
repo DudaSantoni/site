@@ -4,7 +4,7 @@ export const perfis = [
         alt: 'Foto do Newton',
         nome: "Newton",
         descrição: "Lorem ipsum dolor sit amet. Et vitae cupiditate rem quibusdam nobis sit optio porro eum similique molestiae ut sint numquam? Id sunt ipsam est quisquam tempore qui placeat placeat ut facilis consequatur. Qui beatae repellat est illo repellat et atque tenetur sit quos similique qui animi sint.",
-        link: "linkedin.com/in/newtonthomaz"
+        link: "linkedin.com/in/newtonthomaz/"
     },
     {
         image: '/maria.png',
@@ -25,6 +25,6 @@ export const perfis = [
         alt: 'Foto da Gabriella',
         nome: "Gabriella",
         descrição: "Lorem ipsum dolor sit amet. Et vitae cupiditate rem quibusdam nobis sit optio porro eum similique molestiae ut sint numquam? Id sunt ipsam est quisquam tempore qui placeat placeat ut facilis consequatur. Qui beatae repellat est illo repellat et atque tenetur sit quos similique qui animi sint.",
-        link: "https://www.google.com"
+        link: "https://www.linkedin.com/in/gabriellavdcamargo/"
     }
 ];
